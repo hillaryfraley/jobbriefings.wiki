@@ -1,5 +1,3 @@
-##The Four Elements of a Job Briefing
-
 There are four elements in every job briefing:
 1. Daily briefing
 2. Job site assessment
