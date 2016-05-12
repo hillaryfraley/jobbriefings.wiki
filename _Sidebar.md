@@ -1,0 +1,8 @@
+* [Home](https://github.com/hillaryfraley/jobbriefings/wiki)  
+    - [A Note for Lone Workers](https://github.com/hillaryfraley/jobbriefings/wiki/Note-for-Lone-Workers)  
+* [Four Elements of a Job Briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Four-Elements-of-a-Job-Briefing)  
+    - [Daily Briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Daily-Briefing)  
+    - [Job Site Assessment](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Site-Assessment)  
+    - [Job Briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Briefing)
+    - [Post-Job Briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Post-Job-Briefing)  
+* [References](https://github.com/hillaryfraley/jobbriefings/wiki/References)  
