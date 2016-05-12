@@ -1,7 +1,7 @@
 After the job site assessment, the crew comes back together at the job site to hold the job briefing. The job briefing is a detailed discussion of work plans, hazards for the job, information gathered during the job site assessment, and any information that affects the safety of the work to be completed.
 
 ###Job Briefing Requirements
-The Employee in Charge (EIC) or designated crew member (DCM) will use the Job Briefing Form (FM-0002-2015) as a guide for leading the job briefing. You should mention notes and observations from your job site assessment during the job briefing.
+The Employee in Charge (EIC) or designated crew member (DCM) will use the Job Briefing Form (FM-0002-2015) as a guide for leading the job briefing. You should mention any notes and observations from your job site assessment during the job briefing.
 
 The job briefing will include the following topics:  
 * Work procedures.  
