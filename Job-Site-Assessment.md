@@ -1,4 +1,4 @@
-After the daily briefing, you leave the reporting location and drive to the job site. When you arrive at the job site, you must complete a job site assessment.
+After the daily briefing, you will leave the reporting location and drive to the job site. When you arrive at the job site, you must complete a job site assessment.
 
 During the job site assessment, you gather information about the job site that could affect the safety of the day’s work. You will talk about this information during the job briefing.
 
