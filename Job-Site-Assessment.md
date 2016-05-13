@@ -1,6 +1,6 @@
-After the daily briefing, you will leave the reporting location and drive to the job site. When you arrive at the job site, you must complete a job site assessment.
+After the [daily briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Daily-Briefing), you will leave the reporting location and drive to the job site. When you arrive at the job site, you must complete a job site assessment.
 
-During the job site assessment, you gather information about the job site that could affect the safety of the day’s work. You will talk about this information during the job briefing.
+During the job site assessment, you gather information about the job site that could affect the safety of the day’s work. You will talk about this information during the [job briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Briefing).
 
 ###Job Site Assessment Requirements
 During the job site assessment, you look for hazards and gather information about characteristics and conditions of the job site.
@@ -23,4 +23,4 @@ Examples of information to gather during the job site assessment include:
 * Presence of wildlife, pets, customers, pedestrians, or workers from other utilities.  
 
 ###Job Site Assessment Documentation
-You do not have to document the details of your job site assessment. Instead, you should make mental notes of the hazards, characteristics, and conditions you observe so that you can talk about them during the job briefing.
+You do not have to document the details of your job site assessment. Instead, you should make mental notes of the hazards, characteristics, and conditions you observe so that you can talk about them during the [job briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Briefing).
