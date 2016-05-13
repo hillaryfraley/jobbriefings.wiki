@@ -1,8 +1,8 @@
 There are four elements in every job briefing:  
-1. Daily briefing.  
-2. Job site assessment.  
-3. Job briefing.  
-4. Post-job briefing.  
+1. [Daily briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Daily-Briefing).  
+2. [Job site assessment](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Site-Assessment).  
+3. [Job briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Job-Briefing).  
+4. [Post-job briefing](https://github.com/hillaryfraley/jobbriefings/wiki/Post-Job-Briefing).  
 
 Every job requires these four elements, including storm response and service restoration jobs.
 
